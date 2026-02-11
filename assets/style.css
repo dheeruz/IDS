@@ -1,0 +1,60 @@
+/* Main background and text */
+.stApp {
+    background-color: #0e1117;
+    color: #fafafa;
+}
+
+/* Sidebar styling */
+[data-testid="stSidebar"] {
+    background-color: #161b22;
+    border-right: 1px solid #30363d;
+}
+
+/* Custom cards for stats */
+div.css-1r6slb0.e1tzin5v2 {
+    background-color: #1f2937;
+    border: 1px solid #374151;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Metric labels */
+label[data-testid="stMetricLabel"] {
+    color: #9ca3af;
+}
+
+/* Metric values */
+div[data-testid="stMetricValue"] {
+    color: #ffffff;
+}
+
+/* Headers */
+h1, h2, h3 {
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Buttons */
+.stButton>button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 0.5rem 1rem;
+    font-weight: 600;
+}
+
+.stButton>button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Plotly charts background */
+.js-plotly-plot .plotly .main-svg {
+    background: transparent !important;
+}
+
+/* Success/Error messages */
+.stAlert {
+    background-color: #1f2937;
+    color: #ffffff;
+}
